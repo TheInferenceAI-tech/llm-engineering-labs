@@ -1,0 +1,104 @@
+[
+  {
+    "name": "skip_large",
+    "args": [
+      [
+        {
+          "id": "a",
+          "tokens": 7
+        },
+        {
+          "id": "b",
+          "tokens": 4
+        },
+        {
+          "id": "c",
+          "tokens": 2
+        }
+      ],
+      10,
+      3
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "selected": [
+        "a"
+      ],
+      "used_tokens": 7,
+      "remaining_tokens": 0
+    }
+  },
+  {
+    "name": "later_fit",
+    "args": [
+      [
+        {
+          "id": "a",
+          "tokens": 9
+        },
+        {
+          "id": "b",
+          "tokens": 3
+        }
+      ],
+      8,
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "selected": [
+        "b"
+      ],
+      "used_tokens": 3,
+      "remaining_tokens": 3
+    }
+  },
+  {
+    "name": "fully_reserved",
+    "args": [
+      [
+        {
+          "id": "a",
+          "tokens": 1
+        }
+      ],
+      5,
+      5
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "selected": [],
+      "used_tokens": 0,
+      "remaining_tokens": 0
+    }
+  },
+  {
+    "name": "bad_reserve",
+    "args": [
+      [],
+      3,
+      4
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "duplicate",
+    "args": [
+      [
+        {
+          "id": "a",
+          "tokens": 1
+        },
+        {
+          "id": "a",
+          "tokens": 1
+        }
+      ],
+      10,
+      0
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

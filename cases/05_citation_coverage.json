@@ -1,0 +1,88 @@
+[
+  {
+    "name": "mixed",
+    "args": [
+      [
+        {
+          "text": "First claim",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Second claim",
+          "sources": []
+        }
+      ],
+      [
+        "s1"
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "claims": 2,
+      "cited_claims": 1,
+      "coverage": 0.5,
+      "unknown_sources": []
+    }
+  },
+  {
+    "name": "unknown",
+    "args": [
+      [
+        {
+          "text": "Claim",
+          "sources": [
+            "s1",
+            "bad"
+          ]
+        }
+      ],
+      [
+        "s1"
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "claims": 1,
+      "cited_claims": 0,
+      "coverage": 0,
+      "unknown_sources": [
+        "bad"
+      ]
+    }
+  },
+  {
+    "name": "all_known",
+    "args": [
+      [
+        {
+          "text": "Claim",
+          "sources": [
+            "s1",
+            "s1"
+          ]
+        }
+      ],
+      [
+        "s1"
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "claims": 1,
+      "cited_claims": 1,
+      "coverage": 1,
+      "unknown_sources": []
+    }
+  },
+  {
+    "name": "no_claims",
+    "args": [
+      [],
+      []
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

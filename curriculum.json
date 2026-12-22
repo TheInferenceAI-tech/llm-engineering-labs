@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "repository": "llm-engineering-labs",
+  "edition": "0.1.0",
+  "python": ">=3.11",
+  "lessons": [
+    {
+      "id": "01",
+      "title": "Chunk boundaries are a retrieval decision",
+      "function": "chunk_words",
+      "lecture": "lessons/01-chunk-words.md",
+      "exercise": "exercises/01_chunk_words.py",
+      "cases": "cases/01_chunk_words.json"
+    },
+    {
+      "id": "02",
+      "title": "Start with an inspectable retrieval baseline",
+      "function": "rank_documents",
+      "lecture": "lessons/02-rank-documents.md",
+      "exercise": "exercises/02_rank_documents.py",
+      "cases": "cases/02_rank_documents.json"
+    },
+    {
+      "id": "03",
+      "title": "Combine rankings without mixing score scales",
+      "function": "reciprocal_rank_fusion",
+      "lecture": "lessons/03-reciprocal-rank-fusion.md",
+      "exercise": "exercises/03_reciprocal_rank_fusion.py",
+      "cases": "cases/03_reciprocal_rank_fusion.json"
+    },
+    {
+      "id": "04",
+      "title": "Reserve space before adding evidence",
+      "function": "context_budget",
+      "lecture": "lessons/04-context-budget.md",
+      "exercise": "exercises/04_context_budget.py",
+      "cases": "cases/04_context_budget.json"
+    },
+    {
+      "id": "05",
+      "title": "Citations need identity checks and meaning checks",
+      "function": "citation_coverage",
+      "lecture": "lessons/05-citation-coverage.md",
+      "exercise": "exercises/05_citation_coverage.py",
+      "cases": "cases/05_citation_coverage.json"
+    }
+  ]
+}

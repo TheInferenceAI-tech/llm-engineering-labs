@@ -1,0 +1,101 @@
+[
+  {
+    "name": "coverage",
+    "args": [
+      "red fox",
+      [
+        {
+          "id": "b",
+          "text": "red dog"
+        },
+        {
+          "id": "a",
+          "text": "red fox"
+        }
+      ],
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": [
+      {
+        "id": "a",
+        "score": 1
+      },
+      {
+        "id": "b",
+        "score": 0.5
+      }
+    ]
+  },
+  {
+    "name": "ties",
+    "args": [
+      "blue",
+      [
+        {
+          "id": "z",
+          "text": "blue"
+        },
+        {
+          "id": "a",
+          "text": "blue sky"
+        }
+      ],
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": [
+      {
+        "id": "a",
+        "score": 1
+      },
+      {
+        "id": "z",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "name": "no_match",
+    "args": [
+      "moon",
+      [
+        {
+          "id": "a",
+          "text": "earth"
+        }
+      ],
+      3
+    ],
+    "tolerance": 1e-08,
+    "expected": []
+  },
+  {
+    "name": "empty_query",
+    "args": [
+      " !!! ",
+      [],
+      3
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "duplicate_ids",
+    "args": [
+      "red",
+      [
+        {
+          "id": "a",
+          "text": "red"
+        },
+        {
+          "id": "a",
+          "text": "red"
+        }
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]
