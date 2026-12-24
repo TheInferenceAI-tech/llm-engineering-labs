@@ -26,6 +26,9 @@ No dependency installation or account is required. `--solutions` should print 5 
 
 ## Curriculum
 
+![Learning path: chunk, then retrieve & fuse, then check context](assets/learning-path.svg)
+
+
 Each unit follows **understand → implement → test → explain**. Read in order or choose a unit whose prerequisites you can already demonstrate.
 
 | Unit | Lecture and worked example | Exercise | Test contract |
@@ -35,6 +38,14 @@ Each unit follows **understand → implement → test → explain**. Read in ord
 | 03 | [Combine rankings without mixing score scales](lessons/03-reciprocal-rank-fusion.md) | [Implement](exercises/03_reciprocal_rank_fusion.py) | [Cases](cases/03_reciprocal_rank_fusion.json) |
 | 04 | [Reserve space before adding evidence](lessons/04-context-budget.md) | [Implement](exercises/04_context_budget.py) | [Cases](cases/04_context_budget.json) |
 | 05 | [Citations need identity checks and meaning checks](lessons/05-citation-coverage.md) | [Implement](exercises/05_citation_coverage.py) | [Cases](cases/05_citation_coverage.json) |
+
+## Explore these ideas on InferenceAI
+
+These related pages extend the local material; the website exercises can have different inputs and test contracts.
+
+- [Practice chunking text](https://theinferenceai.tech/problems/chunk-text-overlap)
+- [Practice a token budget](https://theinferenceai.tech/problems/token-budget-truncation)
+- [Explore retrieval evaluation](https://theinferenceai.tech/problems/precision-at-k)
 
 ## How to practice
 
